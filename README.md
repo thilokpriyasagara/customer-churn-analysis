@@ -6,7 +6,7 @@
 
 This project presents an end-to-end **Customer Churn Analysis** built in **Power BI**, using a dataset of over **440,000 customer records**. The dashboard helps business stakeholders identify churn patterns, understand customer behavior, and take data-driven retention actions.
 
-> **Churn Rate: 46.51%** | **Total Revenue: $68.54M** | **ARPU: $650.14**
+> **Churn Rate: 56.71%** | **Total Revenue: $278.44M** | **ARPU: $631.62**
 
 ---
 
@@ -19,8 +19,7 @@ customer-churn-analysis/
 ├── 📄 customer_churn_dataset.csv         # Source dataset (440K+ records)
 ├── 🖼️ dashboard_preview.png              # Dashboard screenshot
 ├── 📋 README.md                          # Project documentation
-└── 📂 insights/
-    └── key_findings.md                   # Written summary of insights
+└── 📂  key_findings.md                   # Written summary of insights
 ```
 
 ---
