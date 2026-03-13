@@ -16,9 +16,9 @@ This project presents an end-to-end **Customer Churn Analysis** built in **Power
 customer-churn-analysis/
 │
 ├── 📊 Customer_Churn_Analysis.pbix       # Power BI Dashboard file
+├── 📋 README.md                          # Project documentation
 ├── 📄 customer_churn_dataset.csv         # Source dataset (440K+ records)
 ├── 🖼️ dashboard_preview.png              # Dashboard screenshot
-├── 📋 README.md                          # Project documentation
 └── 📂  key_findings.md                   # Written summary of insights
 ```
 
